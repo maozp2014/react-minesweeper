@@ -167,8 +167,6 @@ export const generateMines = (
   excludeCoords: Set<string> = new Set()
 ): Set<string> => {
   const mines = new Set<string>();
-  const totalCells = rows * cols;
-  
   // 创建所有可用位置的数组
   const availablePositions: string[] = [];
   for (let row = 0; row < rows; row++) {
